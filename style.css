@@ -1,0 +1,24 @@
+.footer {
+  background: white;
+  padding: 20px 30px;
+}
+.footer .paragraph {
+  float: left;
+  margin: 0;
+  font-size: 14px;
+  color: rgba(128, 128, 128, 0.81);
+}
+
+
+.footer .social {
+  float: right;
+}
+
+.footer .social a {
+  background-color: #61c2f7;
+  font-size: 20px;
+  text-decoration: none;
+  color: white;
+  padding: 5px 8px;
+  margin: 0 8px; 
+}
